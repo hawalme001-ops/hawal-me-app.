@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101f3c">
+  <meta name="description" content="HAWAL M&E - Mechanical and Electrical Services, solar and inverter installation, lighting, repairs and product enquiries.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <title>HAWAL M&E</title>
+  <style>
+    :root{--navy:#101f3c;--gold:#d7ad55;--ink:#17243a;--muted:#68758a;--bg:#f4f6fa}
+    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+    header{background:var(--navy);color:#fff;padding:18px max(18px,calc((100% - 980px)/2));display:flex;align-items:center;gap:12px}
+    .mark{background:var(--gold);color:var(--navy);font-weight:900;border-radius:12px;padding:9px 12px}
+    main{max-width:980px;margin:auto;padding:18px}.hero{background:linear-gradient(135deg,var(--navy),#263d66);color:white;padding:26px;border-radius:22px}
+    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:12px 0}
+    .btn{display:inline-block;border:0;border-radius:12px;padding:12px 16px;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;cursor:pointer}
+    h2{margin:26px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+    .card{background:white;border-radius:16px;padding:17px;box-shadow:0 3px 16px #13213a0c}.card h3{margin:5px 0 8px}.muted{color:var(--muted);line-height:1.5}
+    form{display:grid;gap:10px}input,select,textarea{width:100%;padding:12px;border:1px solid #d7dce5;border-radius:10px;font:inherit;background:white}
+    textarea{min-height:100px}footer{max-width:980px;margin:auto;padding:10px 18px 30px;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}nav a{padding:9px 12px;border-radius:999px;background:#e8edf5;color:var(--navy);text-decoration:none;font-weight:700;font-size:13px}
+    #install{display:none;margin-left:auto;background:#fff;color:var(--navy)}.note{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+<header>
+  <div class="mark">H</div><div><strong>HAWAL M&E</strong><div style="font-size:11px;color:#d7ad55">MECHANICAL & ELECTRICAL SERVICES</div></div>
+  <button id="install" class="btn">Install app</button>
+</header>
+<main>
+  <nav><a href="#services">Services</a><a href="#shop">Shop</a><a href="#quote">Request a quote</a><a href="#contact">Contact</a></nav>
+  <section class="hero">
+    <div class="eyebrow">PROFESSIONAL SERVICE • QUALITY WORKMANSHIP</div>
+    <h1>Powering your projects. Delivering quality.</h1>
+    <p>Electrical and mechanical services, solar and inverter solutions, lighting, maintenance and product enquiries.</p>
+    <a class="btn" href="#quote">Request a quotation</a>
+  </section>
+  <section id="services">
+    <h2>Our services</h2>
+    <div class="grid">
+      <article class="card"><h3>⚡ Electrical works</h3><p class="muted">Electrical installation, fittings, fault diagnosis and maintenance.</p></article>
+      <article class="card"><h3>☀️ Solar & inverter</h3><p class="muted">Solar panel, inverter and battery system enquiries and installations.</p></article>
+      <article class="card"><h3>❄️ Air conditioning</h3><p class="muted">Installation, servicing and maintenance.</p></article>
+      <article class="card"><h3>💡 Lighting solutions</h3><p class="muted">General, decorative and profile lighting installations.</p></article>
+      <article class="card"><h3>🛠 Mechanical services</h3><p class="muted">Mechanical installation, repairs and related maintenance.</p></article>
+    </div>
+  </section>
+  <section id="shop">
+    <h2>Shop & product enquiries</h2>
+    <div class="grid">
+      <article class="card"><h3>Lighting products</h3><p class="muted">Ask about current stock and prices.</p></article>
+      <article class="card"><h3>Electrical accessories</h3><p class="muted">Everyday electrical items and accessories.</p></article>
+      <article class="card"><h3>Solar accessories</h3><p class="muted">Ask about availability and suitable options.</p></article>
+      <article class="card"><h3>Fairly used & tokunbo</h3><p class="muted">Selected items; condition and availability vary.</p></article>
+    </div>
+    <p class="note">Product catalogue, live stock, checkout and order tracking are not connected yet. Contact us to confirm availability before payment.</p>
+  </section>
+  <section id="quote">
+    <h2>Request a quotation</h2>
+    <div class="card">
+      <form id="quoteForm">
+        <input id="customer" placeholder="Your name" required>
+        <input id="phone" placeholder="Your phone number" type="tel" required>
+        <select id="service"><option>Electrical installation</option><option>Solar & inverter</option><option>Air conditioning</option><option>Lighting / profile light</option><option>Mechanical services</option><option>Product enquiry</option></select>
+        <textarea id="details" placeholder="Describe the work or product you need" required></textarea>
+        <button class="btn" type="submit">Send request on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact HAWAL M&E</h2>
+    <div class="grid">
+      <article class="card"><h3>☎ 09062053533</h3><p class="muted">Main business contact</p></article>
+      <article class="card"><h3>☎ 08156316205</h3><p class="muted">Alternative contact</p></article>
+      <article class="card"><h3>✉ Hawalme001@gmail.com</h3><p class="muted">Business email</p></article>
+      <article class="card"><h3>📍 Sango Ota, Ogun State</h3><p class="muted">No. 40 Igiagbede Street, Temidire, Sango Ota, Ogun State, Nigeria</p></article>
+    </div>
+    <p><a class="btn" href="https://hawalme-web-aehzzywv.manus.space" target="_blank" rel="noopener">Visit our website</a></p>
+  </section>
+</main>
+<footer>© <span id="year"></span> HAWAL M&E. All rights reserved. Payments should only be made after confirming an official invoice and payment details with HAWAL M&E.</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const msg = `Hello HAWAL M&E, I would like a quotation.%0AName: ${encodeURIComponent(document.getElementById('customer').value)}%0APhone: ${encodeURIComponent(document.getElementById('phone').value)}%0AService: ${encodeURIComponent(document.getElementById('service').value)}%0ADetails: ${encodeURIComponent(document.getElementById('details').value)}`;
+    window.open(`https://wa.me/2349062053533?text=${msg}`, '_blank', 'noopener');
+  });
+  let deferredPrompt;
+  const installButton = document.getElementById('install');
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault(); deferredPrompt = event; installButton.style.display = 'inline-block';
+  });
+  installButton.addEventListener('click', async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installButton.style.display = 'none';
+  });
+  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(console.error));
+</script>
+</body>
+</html>
